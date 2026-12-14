@@ -1,16 +1,16 @@
 # AI Infrastructure Learning Journey
 
-This repository contains my work for the AI Infrastructure Engineer curriculum.
+My learning repository for AI Infrastructure Engineer curriculum.
 
-## Structure
+## Environment
 
-- `modules/` - Notes and exercises for each module
-- `projects/` - Hands-on projects
-- `exercises/` - Practice exercises
-- `notes/` - Personal learning notes
+- Python 3.11
+- Docker installed
+- Kubernetes tools ready
+- VS Code configured
 
 ## Progress
 
-- [ ] Module 01: Foundations
-- [ ] Project 01: Basic Model Serving
-- ...
+- [x] Module 01: Started
+- [ ] Module 02: Not started
+- [ ] Project 01: Not started
